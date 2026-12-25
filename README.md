@@ -68,3 +68,6 @@ This project uses synthetic data created for educational and portfolio purposes.
 ### Certificate Screenshot
 
 ![Cisco Introduction to Data Science Certificate](bbb.png)
+### View My Certificate
+
+[View Introduction to Data Science Certificate](./Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20(2).pdf)

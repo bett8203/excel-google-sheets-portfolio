@@ -52,3 +52,19 @@ This project uses synthetic data created for educational and portfolio purposes.
 
 ### 3. Project Overview
 ![Project Overview](Sales_Project.png)
+## Certifications
+
+### Introduction to Data Science
+
+**Issued by:** Cisco Networking Academy  
+**Completion Date:** November 4, 2025  
+**Duration:** 6 Hours
+
+**Skills Acquired:**
+- Data Analysis
+- Data Validation
+- Data Collection
+
+### Certificate Screenshot
+
+![Cisco Introduction to Data Science Certificate](bbb.png)

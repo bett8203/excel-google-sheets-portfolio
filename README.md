@@ -53,7 +53,16 @@ This project uses synthetic data created for educational and portfolio purposes.
 ### 3. Project Overview
 ![Project Overview](Sales_Project.png)
 ## Certifications
+## google sheets project
 
+### 1. spreedsheet read me
+spreedsheet dashboard.png
+
+### 2. spreedsheet transaction
+transactions.png
+
+### 3. summary overview
+summary.png
 ### Introduction to Data Science
 
 **Issued by:** Cisco Networking Academy  

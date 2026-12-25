@@ -40,3 +40,13 @@ This project uses synthetic data created for educational and portfolio purposes.
 - Inventory Management System
 - Expense Tracking Dashboard
 - Customer Sales Analysis
+## Project Screenshots
+
+### 1. Sales Performance Dashboard
+![Sales Dashboard](Sales_Dashboard.png)
+
+### 2. Sales Data Analysis
+![Sales Analysis](Sales_Analysis.png)
+
+### 3. Project Overview
+![Project Overview](Sales_Project.png)

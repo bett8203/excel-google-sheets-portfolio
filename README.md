@@ -1,2 +1,42 @@
 # excel-google-sheets-portfolio
-I'm Enock Bett, an Excel and Google Sheets enthusiast focused on Data Analysis, Data Cleaning, Spreadsheet Management, Financial Reporting, Sales Analysis, Dashboards, and Data Visualization. I turn complex datasets into clear reports and meaningful business insights.
+# Enock Bett | Data Analysis Portfolio
+
+## About Me
+I'm Enock Bett, an aspiring Data Analyst passionate about Microsoft Excel and Google Sheets. I focus on data cleaning, sales analysis, financial reporting, dashboard development, and data visualization.
+
+## Project 1: Sales Performance Analysis
+
+### Project Overview
+Analyzed a fictional Kenyan electronics retailer's sales dataset containing 60 transactions to evaluate business performance, revenue, costs, and profitability.
+
+### Tools Used
+- Microsoft Excel
+- Excel Formulas
+- Charts and Dashboards
+- Data Cleaning and Formatting
+
+### Key Findings
+- Total Revenue: KES 930,900
+- Total Cost: KES 550,950
+- Total Profit: KES 379,950
+- Profit Margin: 40.82%
+- Highest Revenue Product: Bluetooth Speaker
+- Lowest Revenue Product: Wireless Mouse
+- Best Performing Region: Eldoret
+- Lowest Performing Region: Nakuru
+
+### Skills Demonstrated
+- Data Cleaning
+- Sales Data Analysis
+- Revenue and Profit Calculations
+- Data Visualization
+- Business Performance Reporting
+
+### Dataset
+This project uses synthetic data created for educational and portfolio purposes.
+
+## Upcoming Projects
+- Google Sheets Sales Dashboard
+- Inventory Management System
+- Expense Tracking Dashboard
+- Customer Sales Analysis

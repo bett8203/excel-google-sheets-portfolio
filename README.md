@@ -8,7 +8,9 @@ I'm Enock Bett, an aspiring Data Analyst passionate about Microsoft Excel and Go
 
 ### Project Overview
 Analyzed a fictional Kenyan electronics retailer's sales dataset containing 60 transactions to evaluate business performance, revenue, costs, and profitability.
+### Download Excel Project
 
+[Download Sales Performance Analysis Workbook](./Sales_Performance_Analysis_Enock_Bett.xlsx)
 ### Tools Used
 - Microsoft Excel
 - Excel Formulas

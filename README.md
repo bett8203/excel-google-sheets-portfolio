@@ -105,15 +105,15 @@ Eldoret recorded the highest sales revenue, while Nakuru generated the lowest.
 
 **1. Sales Performance Dashboard**
 
-![Sales shboard.png
+![Sales Performance Dashboard](Sales_Dashboard.png)
 
 **2. Sales Data Analysis**
 
-Sales_Analysis.png
+![Sales Data Analysis](Sales_Analysis.png)
 
 **3. Project Overview**
 
-Sales_Project.png
+![Project Overview](Sales_Project.png)
 
 #### Download Excel Project
 
@@ -186,7 +186,7 @@ Automated running-balance calculations help monitor available funds after each t
 
 **1. Spreadsheet Dashboard**
 
-spreedsheet%20dashboard.png
+![Spreadsheet Dashboard](spreedsheet%20dashboard.png)
 
 **2. Transaction Records**
 
@@ -243,15 +243,15 @@ This project demonstrates how Excel can support inventory monitoring and improve
 
 **1. Inventory Management Dashboard**
 
-Inventory_Dashboard.png
+![Inventory Management Dashboard](Inventory_Dashboard.png)
 
 **2. Inventory Dataset**
 
-Inventory_Data.png
+![Inventory Dataset](Inventory_Data.png)
 
 **3. Reorder Analysis**
 
-Inventory_Reorder.png
+![Reorder Analysis](Inventory_Reorder.png)
 
 #### Download Excel Project
 

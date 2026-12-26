@@ -133,3 +133,25 @@ This project uses synthetic data created for educational and portfolio purposes.
 ### View My Certificate
 
 [View My Cisco Data Science Certificate](https://github.com/bett8203/excel-google-sheets-portfolio/blob/main/Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20(2).pdf)
+---
+
+## Contact Me
+
+I'm open to opportunities involving:
+
+- Excel Data Analysis
+- Google Sheets Automation
+- Data Cleaning and Formatting
+- Dashboard Development
+- Business Reporting
+- Financial Data Analysis
+
+### Let's Connect
+
+**GitHub:** https://github.com/bett8203
+
+**Email:** enockkipruto24@gmail.com
+
+---
+
+*Turning Data into Insights, One Spreadsheet at a Time.*

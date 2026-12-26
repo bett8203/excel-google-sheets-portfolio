@@ -255,7 +255,7 @@ This project demonstrates how Excel can support inventory monitoring and improve
 
 #### Download Excel Project
 
-[Download Inventory_Management_Dashboard_Enock_Bett.xlsx](EXACT_FILE_NAME_HERE.xlsx?raw=1)
+[Download Inventory_Management_Dashboard_Enock_Bett.xlsx](Download%20Inventory%20Management%20Dashboard.xlsx?raw=1)
 
 #### Business Recommendations
 

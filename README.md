@@ -151,7 +151,66 @@ By combining data cleaning, financial calculations, product analysis, regional c
 ---
 
 ### Project 2: Business Expense Tracker
+### Financial Performance Analysis
 
+Analyzed 30 fictional business transactions to evaluate income, expenses, and financial performance.
+
+#### Key Financial Findings
+
+| Financial Indicator | Amount |
+|---|---|
+| Total Income | KES 178,500 |
+| Total Expenses | KES 62,550 |
+| Net Balance | KES 115,950 |
+| Total Transactions | 30 |
+
+### Expense Category Analysis
+
+The analysis identified the following business expenses:
+
+| Expense Category | Amount (KES) |
+|---|---|
+| Rent | 24,000 |
+| Inventory | 19,500 |
+| Utilities | 12,000 |
+| Transport | 4,200 |
+| Supplies | 2,850 |
+
+### Business Insights
+
+**1. Income and Expense Performance**
+
+The business recorded KES 178,500 in income against KES 62,550 in expenses, leaving a positive net balance of KES 115,950.
+
+**2. Major Expense Categories**
+
+Rent accounted for the largest expense, followed by inventory purchases and utilities.
+
+These categories represent important areas for cost monitoring and financial planning.
+
+**3. Financial Tracking**
+
+The running balance calculations demonstrate how businesses can monitor financial activity and track available funds after each transaction.
+
+### Business Recommendations
+
+**1. Monitor Major Expenses**
+
+Regularly review rent, inventory purchases, and utility costs to identify opportunities for better expense management.
+
+**2. Improve Budget Planning**
+
+Establish monthly spending limits for different expense categories and compare actual spending against planned budgets.
+
+**3. Maintain Accurate Financial Records**
+
+Record transactions consistently to support financial transparency, budgeting, and informed decision-making.
+
+### Project Conclusion
+
+This project demonstrates how Google Sheets and Microsoft Excel can support business financial management through organized transaction records, automated calculations, and data visualization.
+
+**Note:** All financial figures are based on synthetic portfolio practice data.
 **Tools:** Google Sheets | Microsoft Excel | Financial Analysis
 
 #### Project Overview

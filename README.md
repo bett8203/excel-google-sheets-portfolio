@@ -144,7 +144,30 @@ spreedsheet%20dashboard.png
 ---
 
 ## Certifications
+---
 
+## Beyond Data Analysis: My Data Science Foundation
+
+My expertise and interests extend beyond traditional spreadsheet analysis into the broader field of Data Science.
+
+Alongside my practical experience with Microsoft Excel and Google Sheets, I have completed the **Introduction to Data Science** course offered by Cisco Networking Academy.
+
+This training strengthened my foundational understanding of how data is collected, validated, analyzed, and used to support informed decision-making.
+
+### How Data Science Strengthens My Analytical Skills
+
+- **Data Collection:** Understanding how information is gathered for analysis.
+- **Data Validation:** Recognizing the importance of accurate and reliable datasets.
+- **Data Analysis:** Exploring information to identify meaningful patterns and insights.
+- **Analytical Thinking:** Approaching business problems through structured, data-driven reasoning.
+
+### My Professional Focus
+
+I combine practical spreadsheet analysis with foundational Data Science knowledge to develop clear reports, organize business information, and communicate actionable insights.
+
+My goal is to continue expanding my analytical capabilities while delivering accurate, meaningful, and well-presented data solutions.
+
+---
 ### Introduction to Data Science
 
 **Issuing Institution:** Cisco Networking Academy

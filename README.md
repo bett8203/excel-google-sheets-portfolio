@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07081a,35:1d1b4b,70:7c3aed,100:00d4ff&height=210&section=header&text=Enock%20Bett&fontSize=48&fontColor=ffffff&desc=Excel%20%7C%20Google%20Sheets%20%7C%20Data%20Analysis&descAlignY=74&descColor=e0e7ff" width="100%" alt="Enock Bett Header">
+</div>
+
+<div align="center">
 
 <img src="main%20photo.jpeg" width="180" alt="Enock Bett Profile Photo">
 
@@ -380,4 +384,8 @@ I'm interested in opportunities involving:
 
 **Enock Bett | Data Analysis Portfolio**
 
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:00d4ff,40:7c3aed,75:1d1b4b,100:07081a&height=120&section=footer" width="100%" alt="Footer Wave">
 </div>

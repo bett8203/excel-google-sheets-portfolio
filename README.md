@@ -23,7 +23,38 @@
 
 ## About Me
 I'm Enock Bett, an aspiring Data Analyst passionate about Microsoft Excel and Google Sheets. I focus on data cleaning, sales analysis, financial reporting, dashboard development, and data visualization.
+---
 
+## Featured Data Analysis Projects
+
+Explore my practical projects in Microsoft Excel and Google Sheets.
+
+### Project 1: Sales Performance Analysis
+
+**Tools:** Microsoft Excel | Data Analysis | Dashboards
+
+Analyzed 60 fictional sales transactions to evaluate revenue, profitability, product performance, and regional sales trends.
+
+**Key Results:**
+- Total Revenue: KES 930,900
+- Total Profit: KES 379,950
+- Profit Margin: 40.82%
+
+![Sales Performance Dashboard](Sales_Dashboard.png)
+
+### Project 2: Business Expense Tracker
+
+**Tools:** Google Sheets | Financial Analysis | Data Visualization
+
+Developed a business expense tracking workbook featuring income and expense calculations, financial summaries, pie charts, and bar graphs.
+
+**Features:**
+- Income and expense tracking
+- Automatic balance calculations
+- Financial reporting
+- Data visualization
+
+---
 ## Project 1: Sales Performance Analysis
 
 ### Project Overview

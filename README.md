@@ -117,7 +117,7 @@ Eldoret recorded the highest sales revenue, while Nakuru generated the lowest.
 
 #### Download Excel Project
 
-Sales_Performance_Analysis_Enock_Bett.xlsx
+[Download Sales_Performance_Analysis_Enock_Bett.xlsx](Sales_Performance_Analysis_Enock_Bett.xlsx?raw=1)
 
 #### Skills Demonstrated
 
@@ -255,7 +255,7 @@ This project demonstrates how Excel can support inventory monitoring and improve
 
 #### Download Excel Project
 
-Inventory_Management_Dashboard_Enock_Bett.xlsx
+[Download Inventory_Management_Dashboard_Enock_Bett.xlsx](Inventory_Management_Dashboard_Enock_Bett.xlsx?raw=1)
 
 #### Business Recommendations
 
@@ -334,7 +334,7 @@ I combine practical spreadsheet analysis with foundational Data Science knowledg
 
 ### View Certificate
 
-Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20%282%29.pdf
+[View Certificate PDF](Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20%282%29.pdf)
 
 ---
 

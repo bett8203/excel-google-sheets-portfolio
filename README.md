@@ -68,7 +68,49 @@ My goal is to help businesses make informed decisions through accurate data anal
 Analyzed a fictional Kenyan electronics retailer's dataset containing **60 sales transactions** to evaluate revenue, profitability, product performance, and regional sales trends.
 
 #### Key Findings
+### Business Insights
 
+The sales analysis of 60 fictional transactions revealed several important findings about business performance.
+
+**1. Revenue and Profitability**
+
+The business generated KES 930,900 in total revenue and KES 379,950 in gross profit, representing a gross profit margin of 40.82%.
+
+This indicates that approximately KES 40.82 remained after product costs for every KES 100 generated in sales, before other operating expenses.
+
+**2. Product Performance**
+
+Bluetooth Speakers generated the highest sales revenue, while Wireless Mice generated the lowest.
+
+This highlights differences in product revenue contributions and provides useful information for inventory planning and marketing decisions.
+
+**3. Regional Performance**
+
+Eldoret recorded the highest sales revenue, while Nakuru generated the lowest.
+
+These differences suggest opportunities to investigate regional customer demand, product availability, and sales performance.
+
+### Business Recommendations
+
+**1. Optimize Inventory Management**
+
+Review product demand and stock levels, particularly for Bluetooth Speakers, to ensure sufficient availability without overstocking.
+
+**2. Improve Lower-Performing Products**
+
+Investigate Wireless Mouse sales performance and consider targeted promotions, product bundles, or pricing adjustments.
+
+**3. Strengthen Regional Sales Strategies**
+
+Analyze factors contributing to Eldoret's stronger revenue performance and explore opportunities to improve sales in Nakuru.
+
+### Conclusion
+
+This project demonstrates how Microsoft Excel can transform raw sales records into meaningful business insights.
+
+By combining data cleaning, financial calculations, product analysis, regional comparisons, and dashboard visualization, businesses can make more informed operational decisions.
+
+**Note:** All findings are based on synthetic portfolio practice data.
 | Performance Indicator | Result |
 |---|---|
 | Total Revenue | KES 930,900 |

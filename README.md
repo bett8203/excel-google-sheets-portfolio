@@ -165,7 +165,7 @@ spreedsheet%20dashboard.png
 
 #### View Certificate
 
-<Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b (2.pdf>)
+[View My Cisco Data Science Certificate](<Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20(2).pdf>)
 
 ---
 
@@ -191,7 +191,11 @@ I'm interested in opportunities involving:
 
 ### Let's Connect
 
-**GitHub:** [bett8203](https://github.com/bett8203)
+-### My GitHub
+
+[View My GitHub Profile](https://github.com/bett8203)
+
+[Explore My Data Analysis Portfolio](https://github.com/bett8203)
 
 **Email:** [enockkipruto24@gmail.com](mailto:enockkipruto24@gmail.com)
 

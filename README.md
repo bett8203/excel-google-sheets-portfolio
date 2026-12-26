@@ -1,157 +1,206 @@
-# excel-google-sheets-portfolio
 <div align="center">
 
 <img src="main%20photo.jpeg" width="180" alt="Enock Bett Profile Photo">
 
-<h1>Enock Bett</h1>
-<div align="center">
+# Enock Bett
 
-<a href="#about-me">About Me</a> |
-<a href="#technical-skills">Skills</a> |
-<a href="#project-1-sales-performance-analysis">Projects</a> |
-<a href="#certifications">Certifications</a>
+### Excel & Google Sheets | Data Analysis | Dashboard Development
+
+**Turning Raw Data into Meaningful Business Insights**
+
+[About Me](#about-me) |
+[Technical Skills](#technical-skills) |
+[Projects](#featured-projects) |
+[Certifications](#certifications) |
+[Contact](#contact-me)
 
 </div>
 
 ---
-<h3>Excel & Google Sheets | Data Analysis | Dashboard Development</h3>
-
-<p>Transforming Raw Data into Meaningful Business Insights</p>
-
-</div>
-# Enock Bett | Data Analysis Portfolio
 
 ## About Me
-I'm Enock Bett, an aspiring Data Analyst passionate about Microsoft Excel and Google Sheets. I focus on data cleaning, sales analysis, financial reporting, dashboard development, and data visualization.
+
+Hi, I'm Enock Bett, a **detail-oriented Data Analyst** passionate about transforming raw data into meaningful business insights.
+
+I specialize in **Microsoft Excel, Google Sheets, Data Cleaning, Sales Analysis, Financial Reporting, Dashboard Development, and Data Visualization**.
+
+Through practical projects, I demonstrate my ability to organize datasets, analyze business performance, identify trends, and present actionable insights.
+
+My goal is to help businesses make informed decisions through accurate data analysis and effective reporting.
+
 ---
 
-## Featured Data Analysis Projects
+## Technical Skills
 
-Explore my practical projects in Microsoft Excel and Google Sheets.
+### Microsoft Excel
+- Data Cleaning and Formatting
+- Excel Formulas: SUM, SUMIF, COUNTIF, IF
+- Sales and Financial Analysis
+- Dashboard Development
+- Charts and Data Visualization
+- Business Reporting
+
+### Google Sheets
+- Spreadsheet Management
+- Data Organization
+- Formulas and Functions
+- Expense Tracking
+- Financial Reporting
+- Dashboard Creation
+
+### Data Analysis
+- Data Validation
+- Data Interpretation
+- Business Performance Analysis
+- Financial Data Analysis
+- Report Preparation
+
+---
+
+## Featured Projects
 
 ### Project 1: Sales Performance Analysis
 
-**Tools:** Microsoft Excel | Data Analysis | Dashboards
+**Tools:** Microsoft Excel | Data Analysis | Data Visualization
 
-Analyzed 60 fictional sales transactions to evaluate revenue, profitability, product performance, and regional sales trends.
+#### Project Overview
 
-**Key Results:**
-- Total Revenue: KES 930,900
-- Total Profit: KES 379,950
-- Profit Margin: 40.82%
+Analyzed a fictional Kenyan electronics retailer's dataset containing **60 sales transactions** to evaluate revenue, profitability, product performance, and regional sales trends.
 
-![Sales Performance Dashboard](Sales_Dashboard.png)
+#### Key Findings
+
+| Performance Indicator | Result |
+|---|---|
+| Total Revenue | KES 930,900 |
+| Total Cost | KES 550,950 |
+| Total Profit | KES 379,950 |
+| Profit Margin | 40.82% |
+| Highest Revenue Product | Bluetooth Speaker |
+| Lowest Revenue Product | Wireless Mouse |
+| Best Performing Region | Eldoret |
+| Lowest Performing Region | Nakuru |
+
+#### Sales Dashboard
+
+![Sales Dashboard](Sales_Dashboard.png)
+
+#### Sales Data Analysis
+
+![Sales Analysis](Sales_Analysis.png)
+
+#### Project Overview Screenshot
+
+![Project Overview](Sales_Project.png)
+
+#### Download Project
+
+[Download Sales Performance Analysis Workbook](Sales_Performance_Analysis_Enock_Bett.xlsx)
+
+**Skills Demonstrated:**
+- Data Cleaning
+- Sales Analysis
+- Revenue Calculations
+- Profitability Analysis
+- Dashboard Development
+- Business Reporting
+
+**Dataset:** Synthetic data created for educational and portfolio purposes.
+
+---
 
 ### Project 2: Business Expense Tracker
 
-**Tools:** Google Sheets | Financial Analysis | Data Visualization
+**Tools:** Google Sheets | Microsoft Excel | Financial Analysis
 
-Developed a business expense tracking workbook featuring income and expense calculations, financial summaries, pie charts, and bar graphs.
+#### Project Overview
 
-**Features:**
-- Income and expense tracking
-- Automatic balance calculations
-- Financial reporting
-- Data visualization
+Developed a business expense tracking workbook using fictional financial records to monitor income, expenses, and business balances.
 
----
-## Project 1: Sales Performance Analysis
+The project demonstrates spreadsheet management, financial - Pie Charts and Bar Graphs
+- Organized Transaction Records
 
-### Project Overview
-Analyzed a fictional Kenyan electronics retailer's sales dataset containing 60 transactions to evaluate business performance, revenue, costs, and profitability.
-### Download Excel Project
+#### Spreadsheet Dashboard
 
-[Download Sales Performance Analysis Workbook](./Sales_Performance_Analysis_Enock_Bett.xlsx)
-### Tools Used
-- Microsoft Excel
-- Excel Formulas
-- Charts and Dashboards
-- Data Cleaning and Formatting
+spreedsheet%20dashboard.png
 
-### Key Findings
-- Total Revenue: KES 930,900
-- Total Cost: KES 550,950
-- Total Profit: KES 379,950
-- Profit Margin: 40.82%
-- Highest Revenue Product: Bluetooth Speaker
-- Lowest Revenue Product: Wireless Mouse
-- Best Performing Region: Eldoret
-- Lowest Performing Region: Nakuru
+#### Transaction Records
 
-### Skills Demonstrated
-- Data Cleaning
-- Sales Data Analysis
-- Revenue and Profit Calculations
-- Data Visualization
-- Business Performance Reporting
-
-### Dataset
-This project uses synthetic data created for educational and portfolio purposes.
-
-## Upcoming Projects
-- Google Sheets Sales Dashboard
-- Inventory Management System
-- Expense Tracking Dashboard
-- Customer Sales Analysis
-## Project Screenshots
-
-### 1. Sales Performance Dashboard
-![Sales Dashboard](Sales_Dashboard.png)
-
-### 2. Sales Data Analysis
-![Sales Analysis](Sales_Analysis.png)
-
-### 3. Project Overview
-![Project Overview](Sales_Project.png)
-## Certifications
-## Google Sheets Project
-
-### 1. Spreadsheet Read Me
-![Spreadsheet Dashboard](spreedsheet%20dashboard.png)
-
-### 2. Spreadsheet Transactions
 ![Transactions](transactions.png)
 
-### 3. Summary Overview
+#### Financial Summary
+
 ![Summary Overview](summary.png)
+
+**Skills Demonstrated:**
+- Spreadsheet Management
+- Financial Data Analysis
+- Data Organization
+- Formula Application
+- Financial Reporting
+- Data Visualization
+
+**Dataset:** Fictional practice data.
+
+---
+
+## Certifications
+
 ### Introduction to Data Science
 
-**Issued by:** Cisco Networking Academy  
-**Completion Date:** November 4, 2025  
-**Duration:** 6 Hours
+**Issuing Institution:** Cisco Networking Academy
 
-**Skills Acquired:**
+**Completion Date:** November 4, 2025
+
+**Course Duration:** 6 Hours
+
+#### Relevant Skills
+
 - Data Analysis
 - Data Validation
 - Data Collection
 
-### Certificate Screenshot
+#### Certificate Preview
 
 ![Cisco Introduction to Data Science Certificate](bbb.png)
-### View My Certificate
 
-### View My Certificate
+#### View Certificate
 
-[View My Cisco Data Science Certificate](https://github.com/bett8203/excel-google-sheets-portfolio/blob/main/Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20(2).pdf)
+<Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b (2.pdf>)
+
+---
+
+## Upcoming Projects
+
+- Inventory Management Dashboard
+- Customer Sales Analysis
+- Advanced Google Sheets Reporting
+- Financial Performance Dashboard
+
 ---
 
 ## Contact Me
 
-I'm open to opportunities involving:
+I'm interested in opportunities involving:
 
 - Excel Data Analysis
-- Google Sheets Automation
-- Data Cleaning and Formatting
+- Google Sheets
+- Data Cleaning
 - Dashboard Development
-- Business Reporting
-- Financial Data Analysis
+- Financial Reporting
+- Business Data Analysis
 
 ### Let's Connect
 
-**GitHub:** https://github.com/bett8203
+**GitHub:** [bett8203](https://github.com/bett8203)
 
-**Email:** enockkipruto24@gmail.com
+**Email:** [enockkipruto24@gmail.com](mailto:enockkipruto24@gmail.com)
 
 ---
 
-*Turning Data into Insights, One Spreadsheet at a Time.*
+<div align="center">
+
+### Turning Data into Insights, One Spreadsheet at a Time.
+
+**Enock Bett | Data Analysis Portfolio**
+
+</div>

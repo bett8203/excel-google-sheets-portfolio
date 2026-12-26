@@ -56,7 +56,13 @@ My goal is to help businesses make informed decisions through accurate data anal
 - Financial Data Analysis
 - Report Preparation
 
----xcel | Data Analysis | Data Visualization
+---
+
+## Featured Projects
+
+### Project 1: Sales Performance Analysis
+
+**Tools:** Microsoft Excel | Data Analysis | Data Visualization
 
 #### Project Overview
 
@@ -99,7 +105,7 @@ Eldoret recorded the highest sales revenue, while Nakuru generated the lowest.
 
 **1. Sales Performance Dashboard**
 
-Sales_Dashboard.png
+![Sales shboard.png
 
 **2. Sales Data Analysis**
 

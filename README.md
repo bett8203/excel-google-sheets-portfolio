@@ -11,6 +11,7 @@
 [About Me](#about-me) |
 [Technical Skills](#technical-skills) |
 [Projects](#featured-projects) |
+[Data Science](#data-science-foundation) |
 [Certifications](#certifications) |
 [Contact](#contact-me)
 
@@ -55,62 +56,14 @@ My goal is to help businesses make informed decisions through accurate data anal
 - Financial Data Analysis
 - Report Preparation
 
----
-
-## Featured Projects
-
-### Project 1: Sales Performance Analysis
-
-**Tools:** Microsoft Excel | Data Analysis | Data Visualization
+---xcel | Data Analysis | Data Visualization
 
 #### Project Overview
 
 Analyzed a fictional Kenyan electronics retailer's dataset containing **60 sales transactions** to evaluate revenue, profitability, product performance, and regional sales trends.
 
 #### Key Findings
-### Business Insights
 
-The sales analysis of 60 fictional transactions revealed several important findings about business performance.
-
-**1. Revenue and Profitability**
-
-The business generated KES 930,900 in total revenue and KES 379,950 in gross profit, representing a gross profit margin of 40.82%.
-
-This indicates that approximately KES 40.82 remained after product costs for every KES 100 generated in sales, before other operating expenses.
-
-**2. Product Performance**
-
-Bluetooth Speakers generated the highest sales revenue, while Wireless Mice generated the lowest.
-
-This highlights differences in product revenue contributions and provides useful information for inventory planning and marketing decisions.
-
-**3. Regional Performance**
-
-Eldoret recorded the highest sales revenue, while Nakuru generated the lowest.
-
-These differences suggest opportunities to investigate regional customer demand, product availability, and sales performance.
-
-### Business Recommendations
-
-**1. Optimize Inventory Management**
-
-Review product demand and stock levels, particularly for Bluetooth Speakers, to ensure sufficient availability without overstocking.
-
-**2. Improve Lower-Performing Products**
-
-Investigate Wireless Mouse sales performance and consider targeted promotions, product bundles, or pricing adjustments.
-
-**3. Strengthen Regional Sales Strategies**
-
-Analyze factors contributing to Eldoret's stronger revenue performance and explore opportunities to improve sales in Nakuru.
-
-### Conclusion
-
-This project demonstrates how Microsoft Excel can transform raw sales records into meaningful business insights.
-
-By combining data cleaning, financial calculations, product analysis, regional comparisons, and dashboard visualization, businesses can make more informed operational decisions.
-
-**Note:** All findings are based on synthetic portfolio practice data.
 | Performance Indicator | Result |
 |---|---|
 | Total Revenue | KES 930,900 |
@@ -122,23 +75,46 @@ By combining data cleaning, financial calculations, product analysis, regional c
 | Best Performing Region | Eldoret |
 | Lowest Performing Region | Nakuru |
 
-#### Sales Dashboard
+#### Business Insights
 
-![Sales Dashboard](Sales_Dashboard.png)
+**Revenue and Profitability**
 
-#### Sales Data Analysis
+The business generated KES 930,900 in revenue and KES 379,950 in gross profit, representing a gross profit margin of approximately 40.82%.
 
-![Sales Analysis](Sales_Analysis.png)
+**Product Performance**
 
-#### Project Overview Screenshot
+Bluetooth Speakers generated the highest revenue, while Wireless Mice generated the lowest.
 
-![Project Overview](Sales_Project.png)
+**Regional Performance**
 
-#### Download Project
+Eldoret recorded the highest sales revenue, while Nakuru generated the lowest.
 
-[Download Sales Performance Analysis Workbook](Sales_Performance_Analysis_Enock_Bett.xlsx)
+#### Business Recommendations
 
-**Skills Demonstrated:**
+1. Monitor inventory availability for high-revenue products.
+2. Investigate lower-performing products and consider targeted promotions.
+3. Review regional sales strategies to identify opportunities for improvement.
+
+#### Project Screenshots
+
+**1. Sales Performance Dashboard**
+
+Sales_Dashboard.png
+
+**2. Sales Data Analysis**
+
+Sales_Analysis.png
+
+**3. Project Overview**
+
+Sales_Project.png
+
+#### Download Excel Project
+
+Sales_Performance_Analysis_Enock_Bett.xlsx
+
+#### Skills Demonstrated
+
 - Data Cleaning
 - Sales Analysis
 - Revenue Calculations
@@ -151,9 +127,14 @@ By combining data cleaning, financial calculations, product analysis, regional c
 ---
 
 ### Project 2: Business Expense Tracker
-### Financial Performance Analysis
 
-Analyzed 30 fictional business transactions to evaluate income, expenses, and financial performance.
+**Tools:** Google Sheets | Microsoft Excel | Financial Analysis
+
+#### Project Overview
+
+Developed a business expense tracking workbook using 30 fictional financial transactions to monitor income, expenses, and business balances.
+
+The project demonstrates spreadsheet management, automated financial calculations, expense categorization, and data visualization.
 
 #### Key Financial Findings
 
@@ -164,9 +145,7 @@ Analyzed 30 fictional business transactions to evaluate income, expenses, and fi
 | Net Balance | KES 115,950 |
 | Total Transactions | 30 |
 
-### Expense Category Analysis
-
-The analysis identified the following business expenses:
+#### Expense Category Analysis
 
 | Expense Category | Amount (KES) |
 |---|---|
@@ -176,63 +155,43 @@ The analysis identified the following business expenses:
 | Transport | 4,200 |
 | Supplies | 2,850 |
 
-### Business Insights
+#### Business Insights
 
-**1. Income and Expense Performance**
+**Financial Performance**
 
 The business recorded KES 178,500 in income against KES 62,550 in expenses, leaving a positive net balance of KES 115,950.
 
-**2. Major Expense Categories**
+**Expense Analysis**
 
-Rent accounted for the largest expense, followed by inventory purchases and utilities.
+Rent represented the largest expense category, followed by inventory purchases and utilities.
 
-These categories represent important areas for cost monitoring and financial planning.
+**Financial Monitoring**
 
-**3. Financial Tracking**
+Automated running-balance calculations help monitor available funds after each transaction.
 
-The running balance calculations demonstrate how businesses can monitor financial activity and track available funds after each transaction.
+#### Business Recommendations
 
-### Business Recommendations
+1. Monitor major operating expenses regularly.
+2. Establish monthly budgets for different expense categories.
+3. Maintain accurate transaction records.
+4. Use financial dashboards to monitor spending patterns.
 
-**1. Monitor Major Expenses**
+#### Project Screenshots
 
-Regularly review rent, inventory purchases, and utility costs to identify opportunities for better expense management.
-
-**2. Improve Budget Planning**
-
-Establish monthly spending limits for different expense categories and compare actual spending against planned budgets.
-
-**3. Maintain Accurate Financial Records**
-
-Record transactions consistently to support financial transparency, budgeting, and informed decision-making.
-
-### Project Conclusion
-
-This project demonstrates how Google Sheets and Microsoft Excel can support business financial management through organized transaction records, automated calculations, and data visualization.
-
-**Note:** All financial figures are based on synthetic portfolio practice data.
-**Tools:** Google Sheets | Microsoft Excel | Financial Analysis
-
-#### Project Overview
-
-Developed a business expense tracking workbook using fictional financial records to monitor income, expenses, and business balances.
-
-The project demonstrates spreadsheet management, financial - Pie Charts and Bar Graphs
-- Organized Transaction Records
-
-#### Spreadsheet Dashboard
+**1. Spreadsheet Dashboard**
 
 spreedsheet%20dashboard.png
 
-#### Transaction Records
+**2. Transaction Records**
 
-![Transactions](transactions.png)
+![Business Transactions](transactions.png)
 
-#### Financial Summary
+**3. Financial Summary**
 
-![Summary Overview](summary.png)
+![Business Financial Summary](summary.png)
 
-**Skills Demonstrated:**
+#### Skills Demonstrated
+
 - Spreadsheet Management
 - Financial Data Analysis
 - Data Organization
@@ -240,35 +199,115 @@ spreedsheet%20dashboard.png
 - Financial Reporting
 - Data Visualization
 
-**Dataset:** Fictional practice data.
+**Dataset:** Synthetic financial records created for portfolio practice.
+
+---
+
+### Project 3: Inventory Management and Stock Analysis Dashboard
+
+**Tools:** Microsoft Excel | Inventory Analysis | Data Visualization
+
+#### Project Overview
+
+Developed an Excel-based Inventory Management Dashboard for a fictional Kenyan electronics retailer, analyzing **40 product records** to monitor stock availability, inventory valuation, and restocking requirements.
+
+The project incorporates automated Excel formulas, conditional formatting, low-stock alerts, and interactive charts to identify inventory shortages and support efficient stock management.
+
+The dashboard provides insights into product availability, inventory value, and reorder priorities, demonstrating practical skills in **Data Analysis, Microsoft Excel, Inventory Management, Data Visualization, Dashboard Development, and Business Reporting**.
+
+#### Business Problem
+
+Businesses need accurate inventory records to monitor product availability, avoid stock shortages, and manage inventory costs effectively.
+
+This project demonstrates how Excel can support inventory monitoring and improve stock management decisions.
+
+#### Key Features
+
+- Inventory tracking for 40 products
+- Automated stock calculations
+- Inventory valuation in KES
+- Low-stock alerts
+- Suggested reorder quantities
+- Product category analysis
+- Inventory performance dashboard
+- Bar graphs and pie charts
+- Reorder monitoring
+
+#### Project Screenshots
+
+**1. Inventory Management Dashboard**
+
+Inventory_Dashboard.png
+
+**2. Inventory Dataset**
+
+Inventory_Data.png
+
+**3. Reorder Analysis**
+
+Inventory_Reorder.png
+
+#### Download Excel Project
+
+Inventory_Management_Dashboard_Enock_Bett.xlsx
+
+#### Business Recommendations
+
+**1. Improve Inventory Monitoring**
+
+Monitor stock levels regularly and identify products approaching their reorder thresholds.
+
+**2. Prioritize Restocking**
+
+Use low-stock alerts and suggested reorder quantities to identify products requiring replenishment.
+
+**3. Optimize Inventory Investment**
+
+Analyze inventory value across product categories to support purchasing and stock allocation decisions.
+
+**4. Improve Business Reporting**
+
+Use Excel dashboards to monitor inventory availability and communicate stock management insights.
+
+#### Skills Demonstrated
+
+- Inventory Data Analysis
+- Microsoft Excel
+- Stock Monitoring
+- Excel Formulas
+- Conditional Formatting
+- Data Visualization
+- Inventory Valuation
+- Business Reporting
+- Analytical Thinking
+
+#### Project Conclusion
+
+This project demonstrates how Microsoft Excel can transform inventory records into meaningful business insights through automated calculations, stock monitoring, and data visualization.
+
+**Dataset:** Synthetic inventory records created for educational and portfolio purposes.
+
+---
+
+## Data Science Foundation
+
+Beyond spreadsheet analysis, I have completed Cisco Networking Academy's **Introduction to Data Science** course.
+
+This training strengthened my foundational understanding of data collection, validation, analysis, and data-driven decision-making.
+
+### How Data Science Strengthens My Skills
+
+- **Data Collection:** Understanding how information is gathered.
+- **Data Validation:** Recognizing the importance of accurate datasets.
+- **Data Analysis:** Exploring information to identify meaningful patterns.
+- **Analytical Thinking:** Approaching business problems through structured reasoning.
+
+I combine practical spreadsheet analysis with foundational Data Science knowledge to organize business information, develop reports, and communicate actionable insights.
 
 ---
 
 ## Certifications
----
 
-## Beyond Data Analysis: My Data Science Foundation
-
-My expertise and interests extend beyond traditional spreadsheet analysis into the broader field of Data Science.
-
-Alongside my practical experience with Microsoft Excel and Google Sheets, I have completed the **Introduction to Data Science** course offered by Cisco Networking Academy.
-
-This training strengthened my foundational understanding of how data is collected, validated, analyzed, and used to support informed decision-making.
-
-### How Data Science Strengthens My Analytical Skills
-
-- **Data Collection:** Understanding how information is gathered for analysis.
-- **Data Validation:** Recognizing the importance of accurate and reliable datasets.
-- **Data Analysis:** Exploring information to identify meaningful patterns and insights.
-- **Analytical Thinking:** Approaching business problems through structured, data-driven reasoning.
-
-### My Professional Focus
-
-I combine practical spreadsheet analysis with foundational Data Science knowledge to develop clear reports, organize business information, and communicate actionable insights.
-
-My goal is to continue expanding my analytical capabilities while delivering accurate, meaningful, and well-presented data solutions.
-
----
 ### Introduction to Data Science
 
 **Issuing Institution:** Cisco Networking Academy
@@ -277,25 +316,24 @@ My goal is to continue expanding my analytical capabilities while delivering acc
 
 **Course Duration:** 6 Hours
 
-#### Relevant Skills
+### Relevant Skills
 
 - Data Analysis
 - Data Validation
 - Data Collection
 
-#### Certificate Preview
+### Certificate Preview
 
 ![Cisco Introduction to Data Science Certificate](bbb.png)
 
-#### View Certificate
+### View Certificate
 
-[View My Cisco Data Science Certificate](<Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20(2).pdf>)
+Introduction_to_Data_Science_certificate_enockkipruto24-gmail-com_a1c87da6-c86d-453e-8f5d-871b3b90879b%20%282%29.pdf
 
 ---
 
 ## Upcoming Projects
 
-- Inventory Management Dashboard
 - Customer Sales Analysis
 - Advanced Google Sheets Reporting
 - Financial Performance Dashboard
@@ -311,17 +349,22 @@ I'm interested in opportunities involving:
 - Data Cleaning
 - Dashboard Development
 - Financial Reporting
+- Inventory Analysis
 - Business Data Analysis
 
 ### Let's Connect
 
--### My GitHub
+**GitHub Profile:**
 
 [View My GitHub Profile](https://github.com/bett8203)
 
-[Explore My Data Analysis Portfolio](https://github.com/bett8203/excel-google-sheets-portfolio)
+**Data Analysis Portfolio:**
 
-**Email:** [enockkipruto24@gmail.com](mailto:enockkipruto24@gmail.com)
+[Explore My Portfolio](https://github.com/bett8203/excel-google-sheets-portfolio)
+
+**Email:**
+
+[enockkipruto24@gmail.com](mailto:enockkipruto24@gmail.com)
 
 ---
 

@@ -1,4 +1,15 @@
 # excel-google-sheets-portfolio
+<div align="center">
+
+<img src="main%20photo.jpeg" width="180" alt="Enock Bett Profile Photo">
+
+<h1>Enock Bett</h1>
+
+<h3>Excel & Google Sheets | Data Analysis | Dashboard Development</h3>
+
+<p>Transforming Raw Data into Meaningful Business Insights</p>
+
+</div>
 # Enock Bett | Data Analysis Portfolio
 
 ## About Me

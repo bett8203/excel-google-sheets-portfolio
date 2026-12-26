@@ -364,13 +364,9 @@ I'm interested in opportunities involving:
 
 ### Let's Connect
 
-**GitHub Profile:**
-
-[View My GitHub Profile](https://github.com/bett8203)
-
 **Data Analysis Portfolio:**
 
-[Explore My Portfolio](https://github.com/bett8203/excel-google-sheets-portfolio)
+[Explore My Portfolio](https://bett8203.github.io/excel-google-sheets-portfolio/)
 
 **Email:**
 

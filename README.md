@@ -195,7 +195,7 @@ I'm interested in opportunities involving:
 
 [View My GitHub Profile](https://github.com/bett8203)
 
-[Explore My Data Analysis Portfolio](https://github.com/bett8203)
+[Explore My Data Analysis Portfolio](https://github.com/bett8203/excel-google-sheets-portfolio)
 
 **Email:** [enockkipruto24@gmail.com](mailto:enockkipruto24@gmail.com)
 

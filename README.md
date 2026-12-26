@@ -4,7 +4,16 @@
 <img src="main%20photo.jpeg" width="180" alt="Enock Bett Profile Photo">
 
 <h1>Enock Bett</h1>
+<div align="center">
 
+<a href="#about-me">About Me</a> |
+<a href="#technical-skills">Skills</a> |
+<a href="#project-1-sales-performance-analysis">Projects</a> |
+<a href="#certifications">Certifications</a>
+
+</div>
+
+---
 <h3>Excel & Google Sheets | Data Analysis | Dashboard Development</h3>
 
 <p>Transforming Raw Data into Meaningful Business Insights</p>
